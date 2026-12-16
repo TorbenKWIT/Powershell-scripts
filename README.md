@@ -7,7 +7,7 @@ Removes and reinstalles corupted windows updates
 if windows blocks the scirpt when you run it run:
 powershell -ExecutionPolicy Bypass -File .\rm-corupted-win-update.ps1
 
-full reset, repair and reinstall 
+- full reset, repair and reinstall 
 ``.\rm-corupted-win-update.ps1``
 
 remove a specific update first, then restart automatically
