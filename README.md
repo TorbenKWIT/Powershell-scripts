@@ -3,7 +3,7 @@
 ## rm-corupted-win-update.ps1
 Removes and reinstalles corupted windows updates
 
-###Usage
+### Usage
 if windows blocks the scirpt when you run it run:
 powershell -ExecutionPolicy Bypass -File .\rm-corupted-win-update.ps1
 
